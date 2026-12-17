@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">Ryzu</string>
+    <string name="tap_service_desc">Dipakai Ryzu hanya untuk melakukan ketukan (tap) di posisi kursor. Tidak membaca isi layar.</string>
+</resources>
